@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuroraTours - Travel With Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-uppercase fw-bold" href="#">AuroraTours</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-uppercase">
+          <li class="nav-item">
+            <a class="nav-link" href="#packages">Packages</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#faq">FAQ</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <div id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active c-item">
+        <img src="Day-4.jpg" class="d-block w-100" alt="Northern Lights">
+        <div class="carousel-caption top-0 mt-5">
+          <p class="fs-3 text-uppercase">Discover the Hidden World</p>
+          <h1 class="display-1 fw-bolder text-capitalize">The Aurora Tours</h1>
+          <button class="btn btn-primary px-4 py-2 fs-5 mt-4" data-bs-toggle="modal" data-bs-target="#booking-modal">
+            Book A Tour
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-item c-item">
+        <img src="day-6.jpg" class="d-block w-100" alt="Mountains">
+        <div class="carousel-caption top-0 mt-5">
+          <p class="fs-3 text-uppercase">Discover the Hidden World</p>
+          <h1 class="display-1 fw-bolder text-capitalize">The Aurora Tours</h1>
+          <button class="btn btn-primary px-4 py-2 fs-5 mt-4" data-bs-toggle="modal" data-bs-target="#booking-modal">
+            Book A Tour
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel-item c-item">
+        <img src="iceland-best-place-northern-lights.jpg" class="d-block w-100" alt="Iceland">
+        <div class="carousel-caption top-0 mt-5">
+          <p class="fs-3 text-uppercase">Discover the Hidden World</p>
+          <h1 class="display-1 fw-bolder text-capitalize">The Aurora Tours</h1>
+          <button class="btn btn-primary px-4 py-2 fs-5 mt-4" data-bs-toggle="modal" data-bs-target="#booking-modal">
+            Book A Tour
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Overview Section -->
+  <section class="overview py-5 bg-light">
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-4">
+          <i class="bi bi-airplane-engines-fill fs-1 text-primary"></i>
+          <p class="mt-2">3 Amazing Destinations</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-wallet-fill fs-1 text-primary"></i>
+          <p class="mt-2">Only 5% Upfront Payment</p>
+        </div>
+        <div class="col-md-4">
+          <i class="bi bi-patch-check-fill fs-1 text-primary"></i>
+          <p class="mt-2">1,000+ Happy Customers</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages Section -->
+  <section id="packages" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-5">Our Tour Packages</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="pexels-stefanstefancik-91216.jpg" class="card-img-top" alt="Tromso">
+            <div class="card-body">
+              <h5 class="card-title">Tromso, Norway</h5>
+              <p class="card-text"> the Northern Lights in Tromso for just $899.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="pexels-therato-1933239.jpg" class="card-img-top" alt="Reykjavik">
+            <div class="card-body">
+              <h5 class="card-title">Reykjavik, Iceland</h5>
+              <p class="card-text">Explore the beauty of Iceland for just $799.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="pexels-tobiasbjorkli-1938348.jpg" class="card-img-top" alt="Yukon">
+            <div class="card-body">
+              <h5 class="card-title">Yukon, Canada</h5>
+              <p class="card-text">Adventure awaits in Yukon for only $849.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking-modal">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Frequently Asked Questions</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+              What is included in the tour package?
+            </button>
+          </h2>
+          <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Our packages include accommodation, guided tours, and select meals. Flights are not included.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+              How do I make a booking?
+            </button>
+          </h2>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Simply click the "Book Now" button on your preferred package and complete the booking form.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+              Can I cancel my booking?
+            </button>
+          </h2>
+          <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Yes, you can cancel up to 14 days before your trip for a full refund.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Modal -->
+  <div class="modal fade" id="booking-modal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Book a Tour</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="row g-2">
+              <div class="col-sm-6">
+                <div class="form-floating">
+                  <input type="email" class="form-control" id="email" placeholder="name@example.com">
+                  <label for="email">Email address</label>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="form-floating">
+                  <select class="form-select" id="tour-select">
+                    <option>Tromso, Norway - $899</option>
+                    <option>Reykjavik, Iceland - $799</option>
+                    <option>Yukon, Canada - $849</option>
+                  </select>
+                  <label for="tour-select">Pick a tour</label>
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-primary">Checkout</button>
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2025 AuroraTours. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

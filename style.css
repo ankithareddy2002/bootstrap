@@ -1,0 +1,77 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+.c-item {
+    height: 100vh;
+    min-height: 500px;
+}
+
+.c-item img {
+    object-fit: cover;
+    height: 100%;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+
+.modal-header {
+     /* background-color: #0d6efd; 
+    */
+    background-color: rgba(0, 0, 0, 0.685);
+    color: #fff;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+
+.faq-section {
+    padding: 4rem 0;
+    background-color: #f8f9fa;
+}
+
+.faq-section h2 {
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+
+.accordion-button {
+    font-weight: bold;
+}
+
+.accordion-body {
+    background-color: #fff;
+}
+
+.footer {
+    background-color: #212529;
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer a {
+    /* color: #0d6efd; */
+    color: rgba(0, 0, 0, 0.395);
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
